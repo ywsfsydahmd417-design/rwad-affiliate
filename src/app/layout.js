@@ -1,8 +1,12 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  images: {
-    unoptimized: true,
-  },
+export const metadata = {
+  title: 'Rwad Affiliate',
+  description: 'منصة التسويق بالعمولة',
 };
 
-export default nextConfig;
+export default function RootLayout({ children }) {
+  return (
+    <html lang="ar" dir="rtl">
+      <body>{children}</body>
+    </html>
+  );
+}
