@@ -1,3 +1,5 @@
+import './globals.css';
+
 export const metadata = {
   title: 'Rwad Affiliate',
   description: 'منصة التسويق بالعمولة',
